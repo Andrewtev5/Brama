@@ -1,0 +1,21 @@
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\bin\Debug\Brama.exe.config
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\bin\Debug\Brama.exe
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\bin\Debug\Brama.pdb
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\obj\Debug\Brama.csproj.AssemblyReference.cache
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\obj\Debug\Brama.Form1.resources
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\obj\Debug\Brama.Properties.Resources.resources
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\obj\Debug\Brama.csproj.GenerateResource.cache
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\obj\Debug\Brama.csproj.CoreCompileInputs.cache
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\obj\Debug\Brama.exe
+C:\Users\chist.LAPTOP-0BJPVPQP\OneDrive\Рабочий стол\Brama\Brama\Brama\obj\Debug\Brama.pdb
+E:\Work\Brama\Brama\Brama\bin\Debug\Brama.exe.config
+E:\Work\Brama\Brama\Brama\bin\Debug\Brama.exe
+E:\Work\Brama\Brama\Brama\bin\Debug\Brama.pdb
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.csproj.AssemblyReference.cache
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.Form1.resources
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.Properties.Resources.resources
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.csproj.GenerateResource.cache
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.csproj.CoreCompileInputs.cache
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.exe
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.pdb
+E:\Work\Brama\Brama\Brama\obj\Debug\Brama.exe.config
